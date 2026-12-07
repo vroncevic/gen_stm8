@@ -4,7 +4,7 @@
 Module
     conf.py
 Copyright
-    Copyright (C) 2018 - 2024 Vladimir Roncevic <elektron.ronca@gmail.com>
+    Copyright (C) 2018 - 2027 Vladimir Roncevic <elektron.ronca@gmail.com>
     gen_stm8 is free software: you can redistribute it and/or modify it
     under the terms of the GNU General Public License as published by the
     Free Software Foundation, either version 3 of the License, or
@@ -27,10 +27,10 @@ from sys import path
 path.insert(0, abspath('../../'))
 
 project: str = 'gen_stm8'
-project_copyright: str = '2026, Vladimir Roncevic <elektron.ronca@gmail.com>'
+project_copyright: str = '2027, Vladimir Roncevic <elektron.ronca@gmail.com>'
 author: str = 'Vladimir Roncevic <elektron.ronca@gmail.com>'
-version: str = '1.4.8'
-release: str = 'https://github.com/vroncevic/gen_stm8/releases'
+version: str = '1.4.9'
+release: str = '1.4.9'
 extensions: list[str] = ['sphinx.ext.autodoc', 'sphinx.ext.viewcode']
 templates_path: list[str] = ['_templates']
 source_suffix: str = '.rst'

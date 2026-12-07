@@ -1,17 +1,17 @@
 name: gen_stm8_package_checker
 on:
   push:
-    branches: [ master ]
+    branches: [ master, main ]
     paths:
       - 'gen_stm8/**'
       - 'tests/**'
-      - 'setup.py'
+      - 'pyproject.toml'
   pull_request:
-    branches: [ master ]
+    branches: [ master, main ]
     paths:
       - 'gen_stm8/**'
       - 'tests/**'
-      - 'setup.py'
+      - 'pyproject.toml'
 jobs:
   build:
     runs-on: ubuntu-latest
