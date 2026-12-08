@@ -72,4 +72,4 @@ class TestGenSTM8BundleRegistry(unittest.TestCase):
             GenSTM8BundleRegistry.create_bundle(None)
 
     def test_get_version(self) -> None:
-        self.assertEqual(GenSTM8BundleRegistry.get_version(), '1.0.5')
+        self.assertEqual(GenSTM8BundleRegistry.get_version(), '1.4.9')

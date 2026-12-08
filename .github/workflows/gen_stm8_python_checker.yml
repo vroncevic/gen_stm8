@@ -2,16 +2,13 @@ name: gen_stm8_python_checker
 
 on:
   push:
-    branches: [ master ]
+    branches: [ master, main ]
     paths:
       - 'gen_stm8/**/*.py'
-      - 'setup.py'
   pull_request:
-    branches: [ master ]
+    branches: [ master, main ]
     paths:
       - 'gen_stm8/**/*.py'
-      - 'setup.py'
-
 permissions:
   contents: read
 
